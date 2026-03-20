@@ -1,6 +1,6 @@
 import { useState, useEffect, useLayoutEffect, useRef, lazy, Suspense } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
-import { S3Assets } from './utils/cloudinaryUrls'
+import { S3Assets } from './utils/assetUrls'
 import { getApiUrl } from './utils/apiConfig'
 
 // Preload critical S3 image assets immediately on module load

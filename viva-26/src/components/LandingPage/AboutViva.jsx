@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { LandingPage } from '../../utils/cloudinaryUrls';
+import { LandingPage } from '../../utils/assetUrls';
 import '../../styles/AboutViva.css';
 
 const bgAbout = LandingPage.bgAbout;

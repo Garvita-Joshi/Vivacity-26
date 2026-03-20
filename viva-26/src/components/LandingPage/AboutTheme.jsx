@@ -1,5 +1,5 @@
 import React from 'react';
-import { LandingPage } from '../../utils/cloudinaryUrls';
+import { LandingPage } from '../../utils/assetUrls';
 import '../../styles/AboutTheme.css';
 
 const aboutThemebg = LandingPage.aboutThemebg;

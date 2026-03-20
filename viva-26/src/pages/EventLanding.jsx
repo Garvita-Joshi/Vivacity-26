@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../styles/EventLanding.css';
-import { EventLanding as EventLandingImages, Events } from '../utils/cloudinaryUrls';
+import { EventLanding as EventLandingImages, Events } from '../utils/assetUrls';
 
 const eventsData = [
     {

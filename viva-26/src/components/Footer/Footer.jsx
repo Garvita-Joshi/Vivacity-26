@@ -5,7 +5,7 @@ import gdgLogo from '../../assets/gdg.png';
 // const FooterLogo = FooterImage.footerLogo;
 // const FooterBg = FooterImage.footer;
 
-import { FooterImg } from '../../utils/cloudinaryUrls';
+import { FooterImg } from '../../utils/assetUrls';
 
 const { footerLogo: FooterLogo, footer: FooterBg } = FooterImg;
 

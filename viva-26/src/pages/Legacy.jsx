@@ -1,4 +1,4 @@
-import { Legacy as LegacyImages } from '../utils/cloudinaryUrls';
+import { Legacy as LegacyImages } from '../utils/assetUrls';
 import '../styles/Legacy.css'
 
 const LegacyBg = LegacyImages.Television;

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import '../styles/Registration.css'
-import { Registration as RegistrationImages } from '../utils/cloudinaryUrls'
+import { Registration as RegistrationImages } from '../utils/assetUrls'
 import doorGif from '../assets/registration/door.gif'
 import Navbar from '../components/Registeration/Navbar'
 

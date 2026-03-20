@@ -1,7 +1,7 @@
 import React, { useState, useEffect, memo } from 'react';
 import { Link } from 'react-router-dom';
 import '../../styles/VivaCountdown.css';
-import { LandingPage, OurTeam, S3Assets } from '../../utils/cloudinaryUrls';
+import { LandingPage, OurTeam, S3Assets } from '../../utils/assetUrls';
 import billBoardPhn from '../../assets/landingPage/billBoardPhn.png';
 import shopsImg from '../../assets/landingPage/shopsImg.png';
 

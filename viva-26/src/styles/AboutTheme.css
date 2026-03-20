@@ -35,9 +35,9 @@
     max-height: 1100px;
     min-height: auto;
     background-image: var(--desktop-bg);
-    background-size: 100% 100%;
+    background-size: cover;
     background-repeat: no-repeat;
-    background-position: 52% center;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -171,7 +171,8 @@
         width: 90vw;
         height: 90vh;
         background-image: var(--mobile-bg);
-        background-size: 100% 100%;
+        background-size: cover;
+        background-position: center;
         margin-top: -2vh;
         margin-left: 0;
     }

@@ -1,6 +1,6 @@
 import React from 'react';
 import '../styles/PastArtist.css';
-import { PastArtist, EventLanding } from '../utils/cloudinaryUrls';
+import { PastArtist, EventLanding } from '../utils/assetUrls';
 import VendorStamp from '../components/VendorStamp';
 
 const FoodVendors = () => {

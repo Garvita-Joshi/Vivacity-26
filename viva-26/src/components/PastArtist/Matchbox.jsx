@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { PastArtist } from '../../utils/cloudinaryUrls';
+import { PastArtist } from '../../utils/assetUrls';
 
 const LeftBottomCorner = PastArtist.LeftBottomCorner;
 const RightBottomCorner = PastArtist.RightBottomCorner;

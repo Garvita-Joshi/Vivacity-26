@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef, useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { Registration } from '../utils/cloudinaryUrls'
+import { Registration } from '../utils/assetUrls'
 import gsap from 'gsap'
 
 const SimpleNavbar = () => {

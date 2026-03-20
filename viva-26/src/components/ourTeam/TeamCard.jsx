@@ -1,4 +1,4 @@
-import { OurTeam } from '../../utils/cloudinaryUrls';
+import { OurTeam } from '../../utils/assetUrls';
 
 const { leftBorder, rightBorder } = OurTeam;
 

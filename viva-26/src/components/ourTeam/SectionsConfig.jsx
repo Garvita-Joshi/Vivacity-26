@@ -1,4 +1,4 @@
-import { OurTeam } from '../../utils/cloudinaryUrls'
+import { OurTeam } from '../../utils/assetUrls'
 import TeamCard from './TeamCard'
 import PhotoCard from './PhotoCard'
 import CulturalCouncilCard from './CulturalCouncilCard'

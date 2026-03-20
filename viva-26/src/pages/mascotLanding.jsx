@@ -1,6 +1,6 @@
 import React from "react";
 import "../styles/mascot.css";
-import { MascotLanding as MascotImages } from '../utils/cloudinaryUrls';
+import { MascotLanding as MascotImages } from '../utils/assetUrls';
 
 // Assets - video from local, images from Cloudinary
 import mascotVideo from "../assets/MascotLanding/mascot-video.mp4";

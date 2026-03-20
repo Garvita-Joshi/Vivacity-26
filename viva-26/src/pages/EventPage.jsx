@@ -1,6 +1,6 @@
 import React from 'react'
 import EventComponent from '../components/Events/EventComponent';
-import { Events } from '../utils/cloudinaryUrls';
+import { Events } from '../utils/assetUrls';
 
 import DanceRulebook from '../data/Events/Dance.pdf'
 import MusicRulebook from '../data/Events/Music.pdf'

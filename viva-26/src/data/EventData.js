@@ -1,6 +1,6 @@
 
 // Import from Cloudinary URLs
-import { Events } from '../utils/cloudinaryUrls';
+import { Events } from '../utils/assetUrls';
 
 export const DanceEvents = [
     { id: 1, title: "PumpItUp", img: Events.Dance.PumpItUp, desc: "A solo western dance battle showcasing power, style, and modern moves—no classical forms allowed." },

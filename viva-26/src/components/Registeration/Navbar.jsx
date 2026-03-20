@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import './Navbar.css'
-import { Registration } from '../../utils/cloudinaryUrls';
+import { Registration } from '../../utils/assetUrls';
 const vivaLogo = Registration.vivacityLogo;
 
 const Navbar = () => {

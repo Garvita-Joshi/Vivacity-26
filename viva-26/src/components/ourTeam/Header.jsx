@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { Link } from 'react-router-dom'
-import { OurTeam } from '../../utils/cloudinaryUrls'
+import { OurTeam } from '../../utils/assetUrls'
 
 const Header = () => {
     const [menuOpen, setMenuOpen] = useState(false)

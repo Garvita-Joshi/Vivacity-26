@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { OurTeam } from '../../utils/cloudinaryUrls';
+import { OurTeam } from '../../utils/assetUrls';
 
 const {
     leftBorder,

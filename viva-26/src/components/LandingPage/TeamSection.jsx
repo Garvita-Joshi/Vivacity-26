@@ -1,4 +1,4 @@
-import { Team as TeamImages } from '../../utils/cloudinaryUrls';
+import { Team as TeamImages } from '../../utils/assetUrls';
 import "../../styles/Team.css";
 
 const VivaLogo = TeamImages.VivaLogo;

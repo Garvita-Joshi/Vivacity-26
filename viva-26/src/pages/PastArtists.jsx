@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import '../styles/PastArtist.css';
 import Matchbox from '../components/PastArtist/Matchbox';
-import { PastArtist } from '../utils/cloudinaryUrls';
+import { PastArtist } from '../utils/assetUrls';
 
 // Cloudinary URLs for images
 const BackgroundImage = PastArtist.PastArtistBackGround;

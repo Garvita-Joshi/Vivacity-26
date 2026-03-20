@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { Events } from '../../utils/cloudinaryUrls';
+import { Events } from '../../utils/assetUrls';
 
 const BackGroundImage = Events.BackGroundImage;
 const TextArea = Events.Dance.YellowTextArea;

@@ -7,7 +7,7 @@ import AboutViva from '../components/LandingPage/AboutViva';
 import AboutTheme from '../components/LandingPage/AboutTheme';
 import Landing from './Landing';
 import CursorLetterTrail from '../components/CursorTrail/CursorLetterTrail';
-import { GateAnimationFrames, GateAnimationFramesPriority } from '../utils/cloudinaryUrls';
+import { GateAnimationFrames, GateAnimationFramesPriority } from '../utils/assetUrls';
 import '../styles/LandingPage.css';
 
 // Tediux Promotional Banner Component
