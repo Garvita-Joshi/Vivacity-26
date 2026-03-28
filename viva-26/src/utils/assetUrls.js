@@ -6,7 +6,8 @@
  */
 
 // ─── Landing Page assets ───────────────────────────────────────────
-import aboutThemeBorderImg from '../assets/landingPage/aboutTheme.png';
+import aboutThemeTitleImg from '../assets/landingPage/aboutTheme.png';
+import aboutThemeBorderImg from '../assets/landingPage/aboutThemeBorder.png';
 import mobileThemeBorderImg from '../assets/landingPage/mobileAboutTheme.png';
 import aboutVivaBorderImg from '../assets/landingPage/aboutVivaBorder.png';
 import aboutThemebg from '../assets/landingPage/aboutThemebg.png';
@@ -299,6 +300,7 @@ export const S3Assets = {
     shops: shopsGif,
     tediuxLogo: tediuxLogoLp,
     thadiJugnoo: thadiJugnooGif,
+    aboutThemeTitle: aboutThemeTitleImg,
     aboutThemeBorder: aboutThemeBorderImg,
     aboutVivaBorder: aboutVivaBorderImg,
 };
@@ -349,6 +351,7 @@ export const LandingPage = {
     mobileJugnooGround,
     nimbuMirchi,
     mobileThemeBorder: mobileThemeBorderImg,
+    aboutThemeTitle: aboutThemeTitleImg,
     registerNow,
     rightHand,
     tediuxLogo: tediuxLogoLp,

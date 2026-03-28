@@ -4,6 +4,7 @@ import '../../styles/AboutTheme.css';
 
 const aboutThemebg = LandingPage.aboutThemebg;
 const mbabTheme = LandingPage.mbabTheme;
+const aboutThemeTitle = LandingPage.aboutThemeTitle;
 const aboutThemeBorder = LandingPage.aboutThemeBorder;
 const mobileThemeBorder = LandingPage.mobileThemeBorder;
 
@@ -44,6 +45,15 @@ const AboutTheme = React.forwardRef((props, ref) => {
                     </div>
 
                     <div className="theme-text-overlay" ref={textRef} style={{ opacity: 0 }}>
+                        {/* Title Image (aboutTheme.png) */}
+                        <div className="theme-title-wrapper">
+                            <img
+                                src={aboutThemeTitle}
+                                alt="Vivacity Theme"
+                                className="theme-title-img"
+                            />
+                        </div>
+
                         {/* Desktop version - Full text */}
                         <div className="theme-description desktop-only-text">
                             <p>
